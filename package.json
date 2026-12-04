@@ -1,6 +1,6 @@
 {
   "name": "file-lock",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Locks a file, and lets go even if the process crashes.",
   "type": "module",
   "main": "src/index.js",
